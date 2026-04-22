@@ -1,0 +1,32 @@
+plugins {
+	id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	testImplementation platform('org.junit:junit-bom:5.9.1')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	implementation 'org.apache.httpcomponents:httpclient:4.5.13'
+	implementation 'org.hibernate:hibernate-core:5.4.30.Final'
+	implementation 'org.hibernate.common:hibernate-commons-annotations:5.1.2.Final'
+	implementation 'commons-io:commons-io:2.14.0'
+	implementation 'javax.persistence:javax.persistence-api:2.2'  // JPA API 예시
+	implementation 'org.apache.poi:poi:5.2.5'
+	implementation 'org.apache.poi:poi-ooxml:5.2.5'
+	implementation 'org.apache.sshd:sshd-sftp:2.5.1'
+	implementation 'org.apache.sshd:sshd-core:2.5.1'   // legacy KEX / contrib 기능
+	implementation 'org.apache.commons:commons-compress:1.20'
+	implementation 'org.apache.ftpserver:ftpserver-core:1.2.0'
+	implementation fileTree(dir: "${project.rootDir}/lib", include: '*.jar')
+
+}
+
+test {
+	useJUnitPlatform()
+}

@@ -1,0 +1,23 @@
+{
+    "ipark_resno": "RES12345678",
+    "area": "01",
+    "site": "SEOUL_RESORT",
+    "arrive_date": "20260501",
+    "leave_date": "20260503",
+    "nights_count": "2",
+    "member_no": "M987654321",
+    "goods_div": "PKG",
+    "owner_div": "MEM",
+    "event_div": "0",
+    "morning_aqua": "Y",
+    "use_name": "홍길동",
+    "use_phone": "02-123-4567",
+    "use_cell_phone": "010-1234-5678",
+    "morning_div": "1",
+    "room_type": "DELUXE_TWIN",
+    "room_count": "1",
+    "person_count": "2",
+    "coupon_year": "2026",
+    "coupon_number": "CPN-AF-9981",
+    "ipark_goodsno": "GDS0012"
+}
